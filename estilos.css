@@ -1,0 +1,49 @@
+/* css reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    background-color: rgb(43, 43, 43);
+    color:white;
+    font-family: monospace, sans-serif;
+    width: 400px;
+    height: 400px;
+    margin: 0 auto;/*centralização da página*/
+    padding-top: 40px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);/*sombra do header*/
+    text-align: center;/*centralização*/
+    border-radius: 5px;/*arredondamento das bordas*/
+}
+h1 {
+    color: rgb(28, 105, 177);
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+button {
+    background-color: rgb(28, 105, 177);
+    color: white;
+    font-family: monospace, sans-serif;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+}
+button:hover {
+    background-color: rgb(20, 78, 131);
+}
+input, label, p {
+    display: block;
+    margin: 10px auto;
+    padding: 2px;
+}
+input{
+    color: rgb(20, 20, 20);
+}
+p {
+    font-size: 18px;
+    font-weight: bold;
+    padding: 5px;
+}
